@@ -2,7 +2,7 @@
 - MSYS2
 - [sl source tree](https://github.com/mtoyoda/sl), or if you want, one with [sl-h](https://github.com/kerolasa/sl/tree/sami)
 
-### Build dependencies:
+### Build dependencies
 In the `mingw32` or `mingw64` shell, install `gcc` and `ncurses`:
 ```bash
 # mingw32
